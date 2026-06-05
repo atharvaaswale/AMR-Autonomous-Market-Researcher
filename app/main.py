@@ -1,5 +1,5 @@
 def main():
-    print("Hello from amr-autonomous-market-researcher!")
+    print("Hello from Atharva to Siddhesh!")
 
 
 if __name__ == "__main__":
